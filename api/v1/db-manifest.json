@@ -2,11 +2,11 @@
   "database": {
     "release_tag": "latest-data",
     "download_url": "https://github.com/jlumbroso/penn-path-scraper/releases/download/latest-data/courses.db.gz",
-    "compressed_size": 343065818,
-    "sha256": "4f9ec76f60a8f5fda420e270b7b90bdb1967065e266d3011d5fc43658a128dd7",
+    "compressed_size": 343984440,
+    "sha256": "cc1337e6361482b51b0a5423d9efe528018a7ac5a924291fb016d0b79192f797",
     "format": "sqlite3",
     "compression": "gzip",
-    "updated_at": "2026-12-24T10:15:14Z"
+    "updated_at": "2026-12-25T10:37:50Z"
   },
   "instructions": {
     "download": "curl -L https://github.com/jlumbroso/penn-path-scraper/releases/download/latest-data/courses.db.gz -o courses.db.gz",
